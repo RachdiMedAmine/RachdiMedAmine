@@ -13,7 +13,7 @@ PROFILE = {
     "name": "Med Amine Rachdi",
     "role": "Software & AI Engineer",
     "tagline": "Reliable software, useful AI, secure by design.",
-    "stack": ["TYPESCRIPT", "NODE", "NEXT.JS", "REACT NATIVE", "PYTHON", "AWS", "INDUSTRIAL IOT"],
+    "stack": ["PYTHON", "TYPESCRIPT", "LLMS", "NEXT.JS", "REACT NATIVE", "DOCKER", "AWS"],
 }
 
 W, H = 1200, 340
