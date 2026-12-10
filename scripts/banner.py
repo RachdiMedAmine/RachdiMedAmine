@@ -9,10 +9,10 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 PROFILE = {
-    "label": "AI  ·  CYBERSECURITY  ·  INDUSTRIAL IOT",
+    "label": "SOFTWARE  ·  AI  ·  CYBERSECURITY",
     "name": "Med Amine Rachdi",
     "role": "Software & AI Engineer",
-    "tagline": "Reliable software, useful AI, secure by design.",
+    "tagline": "Turning ideas into intelligent, secure products.",
     "stack": ["PYTHON", "TYPESCRIPT", "LLMS", "NEXT.JS", "REACT NATIVE", "DOCKER", "AWS"],
 }
 
